@@ -1,1 +1,1 @@
-RESTAPI使用
+XPush使用
